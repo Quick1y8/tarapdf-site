@@ -1,0 +1,60 @@
+:root {
+  --bg: #fbfaf8;
+  --ink: #16161a;
+  --muted: #55555e;
+  --line: #e4e2dd;
+  --accent: #2d6a4f;
+  --band: #efeee9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121214;
+    --ink: #ececef;
+    --muted: #a6a6b0;
+    --line: #2a2a30;
+    --accent: #7cc6a1;
+    --band: #1c1c20;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+.notice {
+  margin: 0;
+  padding: 10px 16px;
+  background: var(--band);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.notice:empty { display: none; }
+.list { max-width: 640px; margin: 0 auto; padding: 20px 16px 8px; }
+.head h1 { margin: 0; font-size: 30px; line-height: 1.15; letter-spacing: -0.01em; }
+.contact { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+.contact + .contact { margin-top: 0; }
+.phone { white-space: nowrap; }
+.effective { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.sec { margin-top: 28px; }
+.sec h2, .legend h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+  color: var(--accent);
+}
+.items { list-style: none; margin: 0; padding: 0; }
+.item { padding: 11px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: 0; }
+.row { display: flex; gap: 14px; align-items: baseline; justify-content: space-between; }
+.name { font-size: 17px; font-weight: 500; overflow-wrap: anywhere; }
+.grams { color: var(--muted); font-weight: 400; font-size: 14px; }
+.price { font-weight: 650; white-space: nowrap; font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
+.desc { margin: 3px 0 0; color: var(--muted); font-size: 15px; }
+.meta { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; }
+.legend { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--line); }
+.legend ol { margin: 6px 0 0; padding-inline-start: 22px; color: var(--muted); font-size: 14px; }
+.broken { margin: 40px 0; font-size: 18px; }
+.foot { max-width: 640px; margin: 0 auto; padding: 18px 16px 32px; color: var(--muted); font-size: 12px; }
