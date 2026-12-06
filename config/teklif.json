@@ -5,5 +5,6 @@
   "interval_active_days": 3,
   "max_shows": 4,
   "quota_warn_percent": 80,
-  "exit_offer": false
+  "exit_offer": false,
+  "review_prompt": true
 }
