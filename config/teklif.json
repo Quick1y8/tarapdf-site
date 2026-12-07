@@ -6,5 +6,6 @@
   "max_shows": 4,
   "quota_warn_percent": 80,
   "exit_offer": false,
-  "review_prompt": true
+  "review_prompt": true,
+  "review_code": false
 }
