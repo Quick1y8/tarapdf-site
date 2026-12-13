@@ -1,12 +1,12 @@
 # TaraPDF
 
-> Kâğıdı tarayıp PDF yapan, imzalayan ve küçülten Android uygulaması. Tarama, metin tanıma ve PDF işlemleri telefonda yapılır; hesap gerekmez.
+> Kâğıdı tarayıp PDF yapan, imzalayan ve küçülten Android, iPhone ve iPad uygulaması. Tarama, metin tanıma ve PDF işlemleri telefonda yapılır; hesap gerekmez.
 
 Türk belgelerini tanır: e-Arşiv ve e-Fatura karekodları, e-Devlet karekodları, ilaç son kullanma tarihi.
 
 ## Durum
 
-- Kapalı testte; Google Play'de henüz herkese açık değil.
+- Google Play'de ve App Store'da yayında.
 - Google Play paket adı: `com.tarapdf.tarapdf`. Benzer adlı başka uygulamalarla ilgisi yoktur.
 - Geliştirici: Kaan Yakuphan Çabukoğlu.
 
@@ -16,6 +16,9 @@ Türk belgelerini tanır: e-Arşiv ve e-Fatura karekodları, e-Devlet karekodlar
 - [Gizlilik politikası](https://tarapdf.com/gizlilik.html): Hangi bilgilerin işlendiği.
 - [Privacy policy](https://tarapdf.com/privacy.html): İngilizce gizlilik metni.
 - [Política de privacidad](https://tarapdf.com/privacidad.html): İspanyolca gizlilik metni.
+- [Kullanım şartları](https://tarapdf.com/kullanim-sartlari.html): Planlar, abonelik, iade, cayma ve sorumluluk.
+- [Terms of use](https://tarapdf.com/terms.html): İngilizce kullanım şartları.
+- [Términos de uso](https://tarapdf.com/terminos.html): İspanyolca kullanım şartları.
 
 ## İletişim
 
